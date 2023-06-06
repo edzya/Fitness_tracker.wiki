@@ -15,7 +15,3 @@ Technology suggestions: React, Node.js, Microsoft SQL(?)
 * Program tracks progress and suggests workouts based on goals
 * Program displays progress over time in a visual format
 
-# EPIC
-
-* A program that tracks fitness progress and suggests workouts based on user goals.
-
