@@ -22,8 +22,8 @@ _Git branch naming conventions are the set of rules which are followed by the de
 
 ***
 
-_Usage:_ branchType__ticketNumber_shortTitle
+_Usage:_ branchType-ticketNumber-shortTitle
 
-_Example:_ FTR_11232_AddNewCategory
+_Example:_ FTR-11232-AddNewCategory
 
 
